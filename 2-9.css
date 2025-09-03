@@ -1,0 +1,57 @@
+/* .container{
+    background-color:red;
+    width:200px;
+    height:200px; */
+
+    /* padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding:20px 10px 40px 20px;(without writing manually in 4 lines we can write it in only one line called shortend property) */
+    /* 
+
+    border-top-width: 10px;
+    border-top-style:solid;
+    border-top-color: green;
+
+    border-right-width: 10px;
+    border-right-style:dotted;
+    border-right-color:yellow;
+
+    border-bottom-width: 10px;
+    border-bottom-style:dashed;
+    border-bottom-color:hotpink;
+
+    border-left-width: 10px;
+    border-left-style:groove;
+    border-left-color:lawngreen; */
+
+    /* border-color:blue;
+    border-width: 5px;
+    border-style:groove;
+    
+    border:2px solid blue; */
+    /* this is shortend propetry without writing all the 3 lines we can write like this */
+
+
+    /* margin-top:100px;
+    margin-bottom:100px;
+    margin-left:100px;
+    margin-left:100px; */
+
+    /* margin:10px 20px 30px 40px; */
+    /*this is shortend propetry without writing all the 3 lines we can write like this and we take negative values as well*/
+    
+
+/* } */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+h1{
+    background-color:goldenrod;
+}
+p{
+    background-color: blue;
+}
